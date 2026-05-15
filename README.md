@@ -1,4 +1,4 @@
-# ARGUS
+# Argus
 
 Infrastructure Observability & Incident Response Platform
 
