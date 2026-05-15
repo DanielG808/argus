@@ -1,36 +1,320 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ARGUS
 
-## Getting Started
+Infrastructure Observability & Incident Response Platform
 
-First, run the development server:
+---
+
+## 📖 Overview
+
+Argus is a full-stack infrastructure observability and incident response platform built with modern web technologies.
+
+The platform is designed to simulate and monitor enterprise infrastructure environments through:
+
+- Simulated monitoring agents
+- Public uptime monitoring
+- Docker service monitoring
+- VMware integrations
+- Incident management workflows
+- Realtime alerting
+- Audit logging
+- Organization-based multi-tenancy
+
+Argus is intended as a portfolio-grade engineering platform demonstrating:
+
+- Full-stack architecture
+- Realtime systems
+- Infrastructure monitoring concepts
+- SaaS multi-tenancy
+- Background job processing
+- Enterprise dashboard design
+- Incident response workflows
+
+---
+
+# ✨ Features
+
+## Infrastructure Monitoring
+
+- Simulated monitoring agents
+- Public URL uptime checks
+- Docker container health monitoring
+- VMware/vSphere integrations
+- Realtime service status updates
+- Latency and uptime tracking
+
+## Incident Management
+
+- Automatic incident generation
+- Severity classification
+- Incident timelines
+- Incident assignments
+- Kanban workflow board
+- Incident acknowledgements
+- Resolution tracking
+
+## Alerting
+
+- CPU threshold alerts
+- Memory threshold alerts
+- Downtime alerts
+- Latency alerts
+- Alert cooldowns
+- Alert history tracking
+
+## Multi-Tenancy
+
+- Organization support
+- Member roles
+- Organization switching
+- Tenant-scoped data isolation
+
+## Observability
+
+- Live metrics streaming
+- Service dashboards
+- Historical trends
+- Audit logs
+- Event timelines
+- Webhook ingestion
+
+---
+
+# 🏗 Tech Stack
+
+## Frontend
+
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- Zustand
+
+## Backend
+
+- Next.js Route Handlers
+- Prisma ORM
+- PostgreSQL
+- Redis
+
+## Infrastructure
+
+- Docker
+- Docker Compose
+- VMware/vSphere integrations
+
+## Realtime
+
+- WebSockets or Server-Sent Events
+
+---
+
+# 📂 Project Structure
+
+```txt
+argus/
+  app/
+    dashboard/
+    incidents/
+    services/
+    monitoring/
+    alerts/
+    settings/
+
+  components/
+    dashboard/
+    incidents/
+    services/
+    monitoring/
+    charts/
+    layout/
+    ui/
+
+  lib/
+    prisma/
+    auth/
+    monitoring/
+    alerts/
+    incidents/
+    websocket/
+
+  prisma/
+    schema.prisma
+    migrations/
+
+  docker/
+    compose/
+
+  scripts/
+    agents/
+    seed/
+
+  public/
+```
+
+---
+
+# 🧠 Core Concepts
+
+## Organizations
+
+Argus supports multi-tenant organizations.
+
+Each organization contains its own:
+
+- Services
+- Alerts
+- Monitoring sources
+- Incidents
+- Members
+- Audit logs
+
+Users may belong to multiple organizations.
+
+---
+
+## Monitoring Sources
+
+Argus supports multiple monitoring sources:
+
+| Source            | Purpose                           |
+| ----------------- | --------------------------------- |
+| Simulated Agents  | Fake infrastructure metrics       |
+| URL Checks        | Public uptime monitoring          |
+| Docker Monitoring | Local container health            |
+| VMware Collector  | vSphere infrastructure monitoring |
+| Webhooks          | External event ingestion          |
+
+---
+
+## Incident Lifecycle
+
+```txt
+Monitoring Event
+      ↓
+Alert Rule Evaluation
+      ↓
+Incident Creation
+      ↓
+Workflow Board
+      ↓
+Resolution
+```
+
+---
+
+# 📊 Planned Dashboards
+
+- System Health Dashboard
+- Incident Dashboard
+- Service Metrics Dashboard
+- Alert Management Dashboard
+- Timeline & Audit Dashboard
+- Integrations Dashboard
+
+---
+
+# 🔥 Realtime Features
+
+- Live metric updates
+- Live incident feed
+- Realtime alerts
+- Live service status changes
+- Live workflow board updates
+
+---
+
+# 🔐 Authentication & Authorization
+
+Argus supports:
+
+- Authentication
+- Protected routes
+- Organization membership
+- Role-based access control
+
+Roles include:
+
+- Owner
+- Admin
+- Member
+
+---
+
+# 🐳 Local Development
+
+## Requirements
+
+- Node.js
+- Docker
+- PostgreSQL
+- Redis
+
+---
+
+## Start Development Environment
+
+```bash
+docker compose up -d
+```
+
+---
+
+## Install Dependencies
+
+```bash
+npm install
+```
+
+---
+
+## Run Prisma Migrations
+
+```bash
+npx prisma migrate dev
+```
+
+---
+
+## Start Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+# 🚀 Future Enhancements
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Notification providers
+- Slack integration
+- Discord integration
+- Email alerting
+- Metrics retention policies
+- Advanced analytics
+- AI-assisted incident summaries
+- Mobile-responsive monitoring views
+- SSO support
+- Kubernetes integrations
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+# 🎯 Portfolio Goals
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Argus is designed to demonstrate competency in:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Full-stack application architecture
+- Modern React/Next.js development
+- Infrastructure monitoring concepts
+- Realtime systems
+- SaaS application design
+- Multi-tenant architecture
+- Enterprise UI/UX patterns
+- Database design
+- Background processing
+- Observability platforms
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+# 📄 License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
